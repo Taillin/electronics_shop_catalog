@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "name": "MacBook Air M3",
+    "brand": "Apple",
+    "price": 1299,
+    "stock": 7,
+    "category": "laptop",
+    "isAvailable": true
+  },
+  {
+    "id": "2",
+    "name": "Iphone Air",
+    "brand": "Apple",
+    "price": 1099,
+    "stock": 12,
+    "category": "smartphones",
+    "isAvailable": true
+  },
+  {
+    "id": "3",
+    "name": "WH-1000XM5",
+    "brand": "Sony",
+    "price": 349,
+    "stock": 15,
+    "category": "audio",
+    "isAvailable": true
+  },
+  {
+    "id": "4",
+    "name": "ThinkPad X1 Carbon",
+    "brand": "Lenovo",
+    "price": 1499,
+    "stock": 4,
+    "category": "laptops",
+    "isAvailable": true
+  },
+  {
+    "id": "5",
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "price": 1099,
+    "stock": 0,
+    "category": "smartphones",
+    "isAvailable": false
+  },
+  {
+    "id": "6",
+    "name": "MX Master 3S",
+    "brand": "Logitech",
+    "price": 99,
+    "stock": 25,
+    "category": "accessories",
+    "isAvailable": true
+  },
+  {
+    "id": "7",
+    "name": "UltraSharp U2723QE",
+    "brand": "Dell",
+    "price": 579,
+    "stock": 6,
+    "category": "monitors",
+    "isAvailable": true
+  },
+  {
+    "id": "8",
+    "name": "AirPods Pro 2",
+    "brand": "Apple",
+    "price": 249,
+    "stock": 18,
+    "category": "audio",
+    "isAvailable": true
+  },
+  {
+    "id": "9",
+    "name": "Keychron K2 Pro",
+    "brand": "Keychron",
+    "price": 119,
+    "stock": 9,
+    "category": "accessories",
+    "isAvailable": true
+  },
+  {
+    "id": "10",
+    "name": "ROG Zephyrus G14",
+    "brand": "ASUS",
+    "price": 1599,
+    "stock": 0,
+    "category": "laptops",
+    "isAvailable": false
+  },
+  {
+    "id": "bd8bcee2-e268-40bc-aba6-d4276995c3b7",
+    "name": "iPad Pro M4",
+    "brand": "Apple",
+    "price": 999,
+    "stock": 5,
+    "category": "tablets",
+    "isAvailable": true
+  }
+]
